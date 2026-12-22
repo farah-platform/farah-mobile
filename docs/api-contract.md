@@ -1,6 +1,6 @@
 # Farah API Contract — Authentication Endpoints
 
-**Base URL:** `https://farah-production.up.railway.app/api`  
+**Base URL:** `https://farah.dr-moh-opt.site/api`  
 **Auth scheme:** Laravel Sanctum — `Authorization: Bearer <token>`  
 **Probed:** 2026-08-23
 

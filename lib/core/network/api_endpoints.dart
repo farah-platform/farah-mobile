@@ -1,7 +1,8 @@
+// فرح: السيرفر صار على VPS (بدل Railway). لبناء نسخة على سيرفر ثاني: --dart-define=API_BASE_URL=...
 class ApiEndpoints {
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'https://farah-backend-production.up.railway.app/api',
+    defaultValue: 'https://farah.dr-moh-opt.site/api',
   );
 
   // Auth
